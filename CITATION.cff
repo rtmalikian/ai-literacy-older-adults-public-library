@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Teaching AI literacy to older adults at a public library: a curriculum design and evidence review"
+type: dataset
+authors:
+  - family-names: "Malikian"
+    given-names: "Raphael T."
+    email: "rtmalikian@gmail.com"
+    orcid: "https://orcid.org/0009-0008-4326-4205"
+    affiliation: "Independent researcher, Palmdale, CA, USA"
+version: "1.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25577695"
+url: "https://rtmalikian.github.io/ai-literacy-older-adults-public-library/"
+repository-code: "https://github.com/rtmalikian/ai-literacy-older-adults-public-library"
+license: CC-BY-4.0
+keywords:
+  - AI literacy
+  - older adults
+  - public libraries
+  - health information
+  - teach-back
+  - curriculum design
+  - digital literacy
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: "Malikian"
+      given-names: "Raphael T."
+      orcid: "https://orcid.org/0009-0008-4326-4205"
+  title: "Teaching AI literacy to older adults at a public library: a curriculum design and evidence review"
+  year: 2026
+  publisher: "Zenodo"
+  doi: "10.5281/zenodo.25577695"
+  url: "https://doi.org/10.5281/zenodo.25577695"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25577695"
+    description: "Version DOI (v1, 23 December 2026)"
+  - type: doi
+    value: "10.5281/zenodo.25577694"
+    description: "All-versions (concept) DOI"
